@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/lake/
+dsi-drift/data/
+*.parquet
+xau-markov/daily_returns.csv
+xau-markov/run.log
+drafts/
