@@ -1,5 +1,7 @@
 # I coded the ICT 2016-17 mentorship and tested every rule I could. Here's what held up.
 
+*A [Dead or Edge](../README.md) audit.*
+
 **Verdict: Dead.** No ICT component showed a tradeable edge after costs.
 
 ## The claim

@@ -1,4 +1,6 @@
-# Strategy Audits
+# Dead or Edge
+
+Every trading strategy gets one of two verdicts: dead, or a real edge.
 
 I take trading strategies people sell or share (courses, Telegram PDFs, "this model works" claims), code them exactly as described, and test them with real costs, out-of-sample data and a proper random baseline. Then I publish the verdict and the code.
 

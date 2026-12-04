@@ -1,5 +1,7 @@
 # Can a Markov regime model trade gold? I tested it on 18 years out of sample.
 
+*A [Dead or Edge](../README.md) audit.*
+
 **Verdict: Dead as a signal.** At best it's a volatility filter, and it made less money than just holding gold.
 
 ## The claim

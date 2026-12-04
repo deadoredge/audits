@@ -1,5 +1,7 @@
 # "+267% in 68 days" on Deriv's Drift Switch index. I rebuilt it and ran the EA. Here's what happened.
 
+*A [Dead or Edge](../README.md) audit.*
+
 **Verdict: Dead.** The drift is real, but the spread costs about as much as the drift can ever pay.
 
 ## The claim
